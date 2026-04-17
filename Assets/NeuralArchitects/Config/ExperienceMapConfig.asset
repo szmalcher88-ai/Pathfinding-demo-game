@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1440af6766633d4ab141a8c036bcb6d, type: 3}
+  m_Name: ExperienceMapConfig
+  m_EditorClassIdentifier: Assembly-CSharp::NeuralArchitects.ExperienceMapConfig
+  DecayFactor: 0.95
+  DecayIntervalSeconds: 1
+  BlurIntervalSeconds: 2
+  BlurCenterWeight: 0.5
+  BlurNeighborWeight: 0.125
+  NodeExpansionWeight: 0.4
+  PathFailureWeight: 0.4
+  TrafficDensityWeight: 0.2
+  SuccessLearningRate: 0.1
+  FailurePenalty: 1
+  TrafficIncrement: 0.1
+  BlockedPenalty: 2
+  MinCost: 0
+  MaxCost: 10
+  DefaultCost: 0.5

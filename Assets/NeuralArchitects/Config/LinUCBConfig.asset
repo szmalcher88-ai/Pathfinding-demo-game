@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8f9e3f0245df2242b13cf6ffc66ee97, type: 3}
+  m_Name: LinUCBConfig
+  m_EditorClassIdentifier: Assembly-CSharp::NeuralArchitects.LinUCBConfig
+  ContextDimension: 6
+  ArmCount: 5
+  Alpha: 1.5
+  RidgeLambda: 0.001
+  DecisionIntervalSeconds: 2
+  RewardClipMin: -1
+  RewardClipMax: 1
+  CreditAssignmentDecay: 0.8
+  DecisionHistorySize: 16
+  HeuristicWeightCenter: 1.5
+  HeuristicWeightScale: 1
+  HeuristicWeightMin: 1
+  HeuristicWeightMax: 3
+  MaxSearchDepthCenter: 3000
+  MaxSearchDepthScale: 2000
+  MaxSearchDepthMin: 500
+  MaxSearchDepthMax: 5000
+  ArmNames:
+  - A*-Balanced
+  - A*-Greedy
+  - A*-Conservative
+  - BFS-Standard
+  - BFS-Limited
+  ArmAlgorithms: 0000000101
+  ArmBaseHeuristicWeights:
+  - 1.2
+  - 2
+  - 1
+  - 1
+  - 1
+  ArmBaseMaxNodes: 88130000b80b000088130000b80b0000dc050000

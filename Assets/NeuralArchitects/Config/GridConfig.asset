@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8899869f19dd2b7478da997f945e13da, type: 3}
+  m_Name: GridConfig
+  m_EditorClassIdentifier: Assembly-CSharp::NeuralArchitects.GridConfig
+  Width: 64
+  Height: 64
+  LayerCount: 16
+  MasterSeed: 42
+  ObstacleDensity: 0.25
+  RampDensity: 0.03
+  PathBudgetPerFrame: 100
+  MaxNodesPerPath: 5000
+  HeuristicWeight: 1.2
+  LayerTransitionPenalty: 10
+  MetricsRingBufferSize: 300

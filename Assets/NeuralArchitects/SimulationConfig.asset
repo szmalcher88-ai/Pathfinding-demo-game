@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4a153e139f1278419cef31e12aa458d, type: 3}
+  m_Name: SimulationConfig
+  m_EditorClassIdentifier: Assembly-CSharp::NeuralArchitects.SimulationConfig
+  GridConfig: {fileID: 11400000, guid: a18ef7804223b7b46be2733cfdfafe2e, type: 2}
+  AgentConfig: {fileID: 11400000, guid: 8a33124d17a6fcf48bb48c6103633518, type: 2}
+  BuildingConfig: {fileID: 11400000, guid: 41538dbbf4983714a86577e733aead5b, type: 2}
+  VisualizationConfig: {fileID: 11400000, guid: d87cc72b139f4b44191991c5ca7a69eb, type: 2}
+  ExperienceMapConfig: {fileID: 11400000, guid: 174a91202837aaf47946c0b42bd42022, type: 2}
+  LinUCBConfig: {fileID: 11400000, guid: 9d701a8bd25a1a1488dfc6c29443a91c, type: 2}
+  MetaArchitectConfig: {fileID: 11400000, guid: 4e7cb68d0f41dcc4d96ea0d57fd3078d, type: 2}
+  AgentCount: 156
+  TimeScale: 1.44
+  EnableMetaController: 1
+  EnableExperienceMap: 1
+  TargetFrameRate: 60
+  SpawnStaggerFrames: 30
